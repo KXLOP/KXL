@@ -1,86 +1,295 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sandya & Kuchu | One year</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,600&family=Caveat:wght@500;700&family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kushal Chaulagain — Personal Website</title>
+  <meta name="description" content="Personal website of Kushal Chaulagain, a recent IT graduate with hands-on advertising and promotional experience, based in Kathmandu, Nepal.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-<body class="locked">
+<body>
 
-<div id="gate">
-  <button id="open" aria-label="Open your surprise">
-    <span class="seal">♥</span>
-    <span class="gate-text">For Sandya, my wifu<small>tap to open</small></span>
-  </button>
-</div>
+  <a class="skip" href="#main">Skip to content</a>
 
-<header class="hero">
-  <img src="photos/treetop.jpg" alt="Sandya and Kuchu sitting together above the valley">
-  <div class="hero-in">
-    <p class="hand">Sandya &amp; Kuchu</p>
-    <h1 id="title">Happy anniversary, wifu</h1>
-    <div id="clock" class="clock" aria-label="Time we have been together"></div>
-    <p class="since">and counting, since 1 October 2025</p>
-  </div>
-</header>
-
-<main>
-  <section id="story">
-    <h2>How it began</h2>
-    <div id="timeline" class="timeline"></div>
-  </section>
-
-  <section id="moments">
-    <h2>Our moments</h2>
-    <div id="gallery" class="gallery"></div>
-    <figure class="video">
-      <video src="photos/our-moment.mp4" controls playsinline preload="metadata"></video>
-      <figcaption class="hand">just us</figcaption>
-    </figure>
-  </section>
-
-  <section id="reasons">
-    <h2>Why I love you</h2>
-    <p class="sub">Tap a heart to open it.</p>
-    <div id="reasonGrid" class="reasons"></div>
-  </section>
-
-  <section id="games">
-    <h2>Play with me</h2>
-    <div class="game">
-      <h3>Find our pairs</h3>
-      <p id="memInfo" class="sub">Match the photos. Moves: 0</p>
-      <div id="memory" class="memory"></div>
+  <header class="nav" id="top">
+    <a class="brand" href="#home" aria-label="Kushal Chaulagain, home">Kushal<span>.</span></a>
+    <nav id="menu" aria-label="Main">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#play">Play</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-tools">
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch between light and dark mode">☾</button>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
     </div>
-    <div class="game">
-      <h3>How well do you know Kuchu?</h3>
-      <div id="quiz"></div>
-    </div>
-  </section>
+  </header>
 
-  <section id="letter">
-    <h2>A letter for you</h2>
-    <article id="letterText" class="letter"></article>
-  </section>
+  <main id="main">
 
-  <section id="ask">
-    <h2>One last question</h2>
-    <p class="big">Will you be my wifu for another year, and the next, and the next?</p>
-    <div class="btns" id="btns">
-      <button class="btn yes" id="yes">Yes</button>
-      <button class="btn no" id="no">No</button>
-    </div>
-    <p id="answer" class="answer" aria-live="polite"></p>
-  </section>
-</main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <p class="hello">Hi, I'm</p>
+        <h1>Kushal<br>Chaulagain</h1>
+        <p class="lead">I create promotional content and advertising materials, and I enjoy working with clients and teams to help businesses get noticed and grow.</p>
+        <div class="actions">
+          <a class="btn primary" href="cv.pdf" download="Kushal-Chaulagain-CV.pdf">Download CV</a>
+          <a class="btn ghost" href="#contact">Contact me</a>
+        </div>
+        <ul class="facts">
+          <li><strong>3+</strong> years of promotional work</li>
+          <li><strong>Recent graduate</strong>, based in Kathmandu</li>
+        </ul>
+      </div>
 
-<footer>Made by Kuchu, with all my time, for Sandya. 1 October 2026.</footer>
+      <div class="hero-photo">
+        <div class="ring">
+          <img src="photo.jpg" alt="Portrait of Kushal Chaulagain" id="photo">
+          <div class="initials" id="initials" aria-hidden="true">KC</div>
+        </div>
+        <span class="badge b1">Creative</span>
+        <span class="badge b2">Reliable</span>
+        <span class="badge b3">Detail-minded</span>
+      </div>
+    </section>
 
-<div id="lightbox" hidden><img alt=""><p class="hand"></p></div>
-<script src="script.js"></script>
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="wrap two-col">
+        <div>
+          <h2>About me</h2>
+        </div>
+        <div class="prose">
+          <p>I recently completed my Bachelor in Information Technology and I am looking for a marketing officer role. I bring hands-on experience in advertising, promotional content, graphic design and web development, and I am motivated, responsible and detail-oriented.</p>
+          <p>My work and freelance projects have built my communication, coordination and problem-solving skills. I can create promotional materials, keep digital records organised, and work smoothly with clients and business teams.</p>
+          <p>I adapt quickly, take responsibility for my tasks, and work well both on my own and in a team. I am also happy to travel across Nepal, visit different locations, and coordinate with government and private organisations.</p>
+        </div>
+      </div>
+
+      <div class="wrap cards-3">
+        <article class="card">
+          <h3>Education</h3>
+          <ul class="timeline">
+            <li><strong>Bachelor in Information Technology</strong><span>ISMT, Tinkune, Kathmandu</span><em>2023 – 2026 · Recently graduated</em></li>
+            <li><strong>+2</strong><span>Kathmandu Model College, Bagbazar</span><em>2021 – 2023</em></li>
+            <li><strong>S.E.E.</strong><span>New Star Pole English Secondary School</span><em>2009 – 2021</em></li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Languages</h3>
+          <div class="lang"><span>Nepali</span><div class="bar"><i style="--w:94%"></i></div><b>94%</b></div>
+          <div class="lang"><span>English</span><div class="bar"><i style="--w:86%"></i></div><b>86%</b></div>
+          <div class="lang"><span>Hindi</span><div class="bar"><i style="--w:84%"></i></div><b>84%</b></div>
+        </article>
+        <article class="card">
+          <h3>Good to know</h3>
+          <ul class="plain">
+            <li>Available for field work and travel across Nepal</li>
+            <li>Comfortable working with government and private offices</li>
+            <li>Quick to learn new systems and procedures</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section alt" id="skills">
+      <div class="wrap">
+        <h2>Skills</h2>
+        <p class="sub">What I can help you with.</p>
+
+        <div class="skill-groups">
+          <div class="group">
+            <h3>Advertising &amp; marketing</h3>
+            <ul class="tags">
+              <li>Promotional content</li>
+              <li>Advertising materials</li>
+              <li>Campaign support</li>
+              <li>Event graphics</li>
+              <li>Audience engagement</li>
+            </ul>
+          </div>
+          <div class="group">
+            <h3>Design &amp; creativity</h3>
+            <ul class="tags">
+              <li>Graphic design</li>
+              <li>Posters &amp; banners</li>
+              <li>Brand identity</li>
+              <li>Visual communication</li>
+              <li>Social media content</li>
+            </ul>
+          </div>
+          <div class="group">
+            <h3>Websites</h3>
+            <ul class="tags">
+              <li>Web design</li>
+              <li>HTML, CSS &amp; JavaScript</li>
+              <li>WordPress</li>
+              <li>Website builders</li>
+            </ul>
+          </div>
+          <div class="group">
+            <h3>Computer &amp; documents</h3>
+            <ul class="tags">
+              <li>Microsoft Word &amp; Excel</li>
+              <li>File management</li>
+              <li>Data entry</li>
+              <li>Record keeping</li>
+              <li>Email &amp; internet</li>
+              <li>PDF &amp; online forms</li>
+            </ul>
+          </div>
+          <div class="group">
+            <h3>Working with people</h3>
+            <ul class="tags">
+              <li>Client communication</li>
+              <li>Coordination</li>
+              <li>Relationship building</li>
+              <li>Negotiation</li>
+              <li>Problem-solving</li>
+              <li>Adaptability</li>
+              <li>Field work &amp; travel</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="wrap">
+        <h2>Experience</h2>
+        <p class="sub">Where I have worked.</p>
+
+        <div class="jobs">
+          <article class="job">
+            <div class="when">Jan 2023 – Dec 2024</div>
+            <div>
+              <h3>Graphic Designer</h3>
+              <p class="org">INV Esports</p>
+              <ul>
+                <li>Created promotional graphics and advertising materials for events and social media.</li>
+                <li>Supported branding and promotion to grow audience engagement.</li>
+                <li>Coordinated design needs and delivered visuals to project requirements.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="job">
+            <div class="when">Jan 2024 – Jul 2024</div>
+            <div>
+              <h3>Graphic Designer</h3>
+              <p class="org">Vape Town</p>
+              <ul>
+                <li>Designed promotional posters, banners and marketing materials.</li>
+                <li>Supported brand promotion through clear, creative visuals.</li>
+                <li>Delivered advertising content to business requirements.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="job">
+            <div class="when">2022 – Present</div>
+            <div>
+              <h3>Freelance Web Designer</h3>
+              <p class="org">Self-employed</p>
+              <ul>
+                <li>Designed and built simple, personalised websites for friends and family.</li>
+                <li>Worked directly with clients to match each site to their needs.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLAY -->
+    <section class="section alt" id="play">
+      <div class="wrap">
+        <h2>Take a break</h2>
+        <p class="sub">Two quick games. No sign-up, no pressure.</p>
+
+        <div class="games">
+          <!-- Memory -->
+          <article class="game">
+            <div class="game-head">
+              <h3>Match the pairs</h3>
+              <div class="stats"><span>Moves: <b id="moves">0</b></span><span>Best: <b id="best">–</b></span></div>
+            </div>
+            <p class="hint">Flip two cards. Find all 8 matching pairs in the fewest moves.</p>
+            <div class="board" id="board" aria-label="Memory card game"></div>
+            <div class="game-foot">
+              <p class="msg" id="memMsg" role="status" aria-live="polite"></p>
+              <button class="btn small" id="memReset" type="button">New game</button>
+            </div>
+          </article>
+
+          <!-- Pop -->
+          <article class="game">
+            <div class="game-head">
+              <h3>Catch the bright ideas</h3>
+              <div class="stats"><span>Time: <b id="time">20</b>s</span><span>Score: <b id="score">0</b></span><span>Best: <b id="popBest">0</b></span></div>
+            </div>
+            <p class="hint">Click each light bulb before it disappears. You have 20 seconds.</p>
+            <div class="arena" id="arena" aria-label="Catching game area">
+              <button class="start-overlay btn primary" id="popStart" type="button">Start</button>
+            </div>
+            <p class="msg" id="popMsg" role="status" aria-live="polite"></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="wrap two-col">
+        <div>
+          <h2>Let's work together</h2>
+          <p class="sub">Have a project, a job opening or just a question? Send me a message.</p>
+
+          <ul class="contact-list">
+            <li><span>Email</span><a href="mailto:kushalnjr10@gmail.com">kushalnjr10@gmail.com</a></li>
+            <li><span>Phone</span><a href="tel:+9779841908737">+977 9841908737</a></li>
+            <li><span>Location</span>Kageshwori Manohara-9, Kathmandu</li>
+          </ul>
+
+          <ul class="socials">
+            <li><a href="https://www.instagram.com/kushal_isokay/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.facebook.com/kushal.chaulagain.3/" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://github.com/KXLOP" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/kushal-chaulagain-0a9820318/" target="_blank" rel="noopener">LinkedIn</a></li>
+          </ul>
+        </div>
+
+        <form class="form" id="contactForm" novalidate>
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+
+          <label for="email">Your email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+          <button class="btn primary" type="submit">Send message</button>
+          <a class="btn ghost" href="cv.pdf" download="Kushal-Chaulagain-CV.pdf">Download CV</a>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Kushal Chaulagain</p>
+    <a href="#top">Back to top</a>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
